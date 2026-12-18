@@ -1,0 +1,9 @@
+Balance: no signs, zero face, plus and minus = [28755, 210, 575, 1925]
+Symbolic odd-sector determinant and obstruction: exact
+Exact kernel tests 45 signed rejections 21
+Root [0.077799802586036562418994019660296512867 +/- 5.97e-40]
+Positive leading minors for X and shifted Lyapunov form: 24
+Certified in-plane decay > 0.0001; distinct frequencies; mutations rejected 5
+4 sites; nullity 6, smallest nontrivial real part -0.533097199
+4 sites; nullity 6, smallest nontrivial real part -0.216920351
+7 sites; nullity 6, smallest nontrivial real part 0.00445256443
